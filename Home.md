@@ -1,4 +1,4 @@
-![Logo](../../admin/autodarts.svg)
+![Logo](https://raw.githubusercontent.com/inventwo/ioBroker.autodarts/main/admin/autodarts.svg)
 ### Adapter for Autodarts Integration
 
 
