@@ -1,0 +1,17 @@
+[![NPM version](https://img.shields.io/npm/v/iobroker.autodarts?style=flat-square)](https://www.npmjs.com/package/iobroker.trashschedule)
+[![Downloads](https://img.shields.io/npm/dm/iobroker.autodarts?label=npm%20downloads&style=flat-square)](https://www.npmjs.com/package/iobroker.autodarts)
+![node-lts](https://img.shields.io/node/v-lts/iobroker.autodarts?style=flat-square)
+![Libraries.io dependency status for latest release](https://img.shields.io/librariesio/release/npm/iobroker.autodarts?label=npm%20dependencies&style=flat-square)
+
+![GitHub](https://img.shields.io/github/license/inventwo/iobroker.autodarts?style=flat-square)
+![GitHub repo size](https://img.shields.io/github/repo-size/inventwo/iobroker.autodarts?logo=github&style=flat-square)
+![GitHub commit activity](https://img.shields.io/github/commit-activity/m/inventwo/iobroker.autodarts?logo=github&style=flat-square)
+![GitHub last commit](https://img.shields.io/github/last-commit/inventwo/iobroker.autodarts?logo=github&style=flat-square)
+![GitHub issues](https://img.shields.io/github/issues/inventwo/iobroker.autodarts?logo=github&style=flat-square)
+![GitHub Workflow Status](https://img.shields.io/github/actions/workflow/status/inventwo/iobroker.autodarts/test-and-release.yml?branch=master&logo=github&style=flat-square)
+
+## Versions
+
+![Beta](https://img.shields.io/npm/v/iobroker.trashschedule.svg?color=red&label=beta)
+![Stable](http://iobroker.live/badges/trashschedule-stable.svg)
+![Installed](http://iobroker.live/badges/trashschedule-installed.svg)
