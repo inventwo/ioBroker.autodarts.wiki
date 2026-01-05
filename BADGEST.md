@@ -1,4 +1,5 @@
-[![NPM version](https://img.shields.io/npm/v/iobroker.autodarts?style=flat-square)](https://www.npmjs.com/package/iobroker.trashschedule)
+[![NPM version](https://img.shields.io/npm/v/iobroker.autodarts?style=flat-square)](https://www.npmjs.com/package/iobroker.autodarts)
+[![NPM Version](https://nodei.co/npm/iobroker.autodarts.svg?style=shields&data=v,u,d&color=orange)](https://www.npmjs.com/package/iobroker.autodarts)
 [![Downloads](https://img.shields.io/npm/dm/iobroker.autodarts?label=npm%20downloads&style=flat-square)](https://www.npmjs.com/package/iobroker.autodarts)
 ![node-lts](https://img.shields.io/node/v-lts/iobroker.autodarts?style=flat-square)
 ![Libraries.io dependency status for latest release](https://img.shields.io/librariesio/release/npm/iobroker.autodarts?label=npm%20dependencies&style=flat-square)
