@@ -1,4 +1,5 @@
-Welcome to the ioBroker.autodarts wiki!
+![Logo](../../admin/autodarts.svg)
+### Adapter for Autodarts Integration
 
 
 Here you can find the official documentation in your language.:
