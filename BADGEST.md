@@ -4,6 +4,8 @@
 ![node-lts](https://img.shields.io/node/v-lts/iobroker.autodarts?style=flat-square)
 ![Libraries.io dependency status for latest release](https://img.shields.io/librariesio/release/npm/iobroker.autodarts?label=npm%20dependencies&style=flat-square)
 
+![Test and Release](https://github.com/ioBroker/ioBroker.autodarts/workflows/Test%20and%20Release/badge.svg)
+
 ![GitHub](https://img.shields.io/github/license/inventwo/iobroker.autodarts?style=flat-square)
 ![GitHub repo size](https://img.shields.io/github/repo-size/inventwo/iobroker.autodarts?logo=github&style=flat-square)
 ![GitHub commit activity](https://img.shields.io/github/commit-activity/m/inventwo/iobroker.autodarts?logo=github&style=flat-square)
