@@ -13,4 +13,6 @@ Hier findest du die offizielle dokumention in deiner Sprache:
 
 About us:
 
+![Logo](https://github.com/inventwo/ioBroker.autodarts/blob/main/admin/inventwo.svg)
+
 https://github.com/inventwo
