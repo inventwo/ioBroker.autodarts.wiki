@@ -1,7 +1,9 @@
 ![Logo](https://raw.githubusercontent.com/inventwo/ioBroker.autodarts/main/admin/autodarts.svg)
 ### Adapter for Autodarts Integration
 <hr>
+
 [![NPM Version](https://nodei.co/npm/iobroker.autodarts.svg?style=shields&data=v,u,d&color=orange)](https://www.npmjs.com/package/iobroker.autodarts)
+
 <hr>
 
 Here you can find the official documentation in your language.:
