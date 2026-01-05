@@ -17,4 +17,5 @@ About us:
 ![Logo](https://github.com/inventwo/ioBroker.autodarts/blob/main/admin/inventwo.svg)
 
 https://github.com/inventwo
+
 [![Paypal Donation](https://img.shields.io/badge/paypal-donate%20|%20spenden-green.svg)](https://www.paypal.com/donate/?hosted_button_id=7W6M3TFZ4W9LW)
