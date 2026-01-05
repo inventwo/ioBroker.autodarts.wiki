@@ -1,0 +1,1 @@
+Copyright (c) 2026 skvarel [sk@inventwo.com](mailto:sk@inventwo.com)
