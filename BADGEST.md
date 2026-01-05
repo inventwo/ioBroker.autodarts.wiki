@@ -3,7 +3,6 @@
 [![Downloads](https://img.shields.io/npm/dm/iobroker.autodarts?label=npm%20downloads&style=flat-square)](https://www.npmjs.com/package/iobroker.autodarts)
 ![node-lts](https://img.shields.io/node/v-lts/iobroker.autodarts?style=flat-square)
 ![Libraries.io dependency status for latest release](https://img.shields.io/librariesio/release/npm/iobroker.autodarts?label=npm%20dependencies&style=flat-square)
-
 ![Test and Release](https://github.com/inventwo/ioBroker.autodarts/workflows/Test%20and%20Release/badge.svg)
 
 ![GitHub](https://img.shields.io/github/license/inventwo/iobroker.autodarts?style=flat-square)
