@@ -8,3 +8,9 @@ Here you can find the official documentation in your language.:
 
 Hier findest du die offizielle dokumention in deiner Sprache:
 - 🇩🇪 [Dokumentation](https://github.com/inventwo/ioBroker.autodarts/blob/main/docs/de/README.md)
+
+<hr>
+
+About us:
+
+https://github.com/inventwo
