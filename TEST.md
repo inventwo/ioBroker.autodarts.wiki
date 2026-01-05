@@ -12,6 +12,6 @@
 
 ## Versions
 
-![Beta](https://img.shields.io/npm/v/iobroker.trashschedule.svg?color=red&label=beta)
-![Stable](http://iobroker.live/badges/trashschedule-stable.svg)
-![Installed](http://iobroker.live/badges/trashschedule-installed.svg)
+![Beta](https://img.shields.io/npm/v/iobroker.autodarts.svg?color=red&label=beta)
+![Stable](http://iobroker.live/badges/autodarts-stable.svg)
+![Installed](http://iobroker.live/badges/autodarts-installed.svg)
