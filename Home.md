@@ -15,5 +15,6 @@ Hier findest du die offizielle dokumention in deiner Sprache:
 About us:
 
 ![Logo](https://github.com/inventwo/ioBroker.autodarts/blob/main/admin/inventwo.svg)
+[![Paypal Donation](https://img.shields.io/badge/paypal-donate%20|%20spenden-green.svg)](https://www.paypal.com/donate/?hosted_button_id=7W6M3TFZ4W9LW)
 
 https://github.com/inventwo
