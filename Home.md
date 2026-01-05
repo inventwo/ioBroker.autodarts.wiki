@@ -1,4 +1,4 @@
 Welcome to the ioBroker.autodarts wiki!
 
-- 🇺🇸 [Documentation](./docs/en/README.md)
-- 🇩🇪 [Dokumentation](./docs/de/README.md)
+- 🇺🇸 [Documentation](https://github.com/inventwo/ioBroker.autodarts/blob/main/docs/de/README.md)
+- 🇩🇪 [Dokumentation](https://github.com/inventwo/ioBroker.autodarts/blob/main/docs/en/README.md)
